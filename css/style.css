@@ -1,17 +1,19 @@
-.hero-box {
-    background: linear-gradient(rgba(7, 61, 49, 0.7), rgba(7, 61, 49, 0.7)),
-                url("../assets/images/banner.jpg") center/cover no-repeat;
+/* Bài thi CSE122: viết CSS tại đây. */
+.TrangChu {
+    color: #08792e !important;
+    border-bottom: 2px solid #08792e !important;
 }
 
-.btn-success {
-    background-color: #08792e;
-    border-color: #08792e;
+#hero {
+    height: 450px;
+    background-image: url("../assets/images/banner.jpg");
+    background-size: cover;
+    background-position: center;
 }
 
-.btn-success:hover {
-    background-color: #073d31;
+#Text {
+    border-bottom: 2px solid #08792e;
 }
-
-.footer-box {
-    background-color: #073d31;
+.GachDuoi {
+    border-bottom: 1px solid white;
 }
