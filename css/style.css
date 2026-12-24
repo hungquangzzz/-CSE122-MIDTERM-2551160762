@@ -1,1 +1,17 @@
-/* Bài thi CSE122: viết CSS tại đây. */
+.hero-box {
+    background: linear-gradient(rgba(7, 61, 49, 0.7), rgba(7, 61, 49, 0.7)),
+                url("../assets/images/banner.jpg") center/cover no-repeat;
+}
+
+.btn-success {
+    background-color: #08792e;
+    border-color: #08792e;
+}
+
+.btn-success:hover {
+    background-color: #073d31;
+}
+
+.footer-box {
+    background-color: #073d31;
+}
